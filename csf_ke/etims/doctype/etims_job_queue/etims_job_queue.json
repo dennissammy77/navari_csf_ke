@@ -32,7 +32,15 @@
   "completion_time",
   "error_details_section",
   "error_message",
-  "error_callback"
+  "error_callback",
+  "request_id",
+  "dedupe_key",
+  "attempt_count",
+  "max_retries",
+  "next_retry_at",
+  "is_terminal",
+  "failure_class",
+  "last_error"
  ],
  "fields": [
   {
@@ -86,7 +94,7 @@
    "in_preview": 1,
    "in_standard_filter": 1,
    "label": "Status",
-   "options": "Pending\nProcessing\nCompleted\nFailed",
+   "options": "Pending\nProcessing\nCompleted\nFailed\nPending\nProcessing\nRetrying\nCompleted\nSuccess\nFailed\nCancelled",
    "read_only": 1
   },
   {
@@ -235,13 +243,55 @@
    "fieldtype": "Int",
    "label": "Page",
    "read_only": 1
+  },
+  {
+   "fieldname": "request_id",
+   "fieldtype": "Data",
+   "label": "request_id"
+  },
+  {
+   "fieldname": "dedupe_key",
+   "fieldtype": "Data",
+   "label": "dedupe_key",
+   "unique": 1
+  },
+  {
+   "fieldname": "attempt_count",
+   "fieldtype": "Int",
+   "label": "attempt_count"
+  },
+  {
+   "fieldname": "max_retries",
+   "fieldtype": "Int",
+   "label": "max_retries"
+  },
+  {
+   "fieldname": "next_retry_at",
+   "fieldtype": "Datetime",
+   "label": "next_retry_at"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_terminal",
+   "fieldtype": "Check",
+   "label": "is_terminal"
+  },
+  {
+   "fieldname": "failure_class",
+   "fieldtype": "Data",
+   "label": "failure_class"
+  },
+  {
+   "fieldname": "last_error",
+   "fieldtype": "Small Text",
+   "label": "last_error"
   }
  ],
  "grid_page_length": 50,
  "in_create": 1,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-06-20 05:25:01.041220",
+ "modified": "2026-11-13 12:06:00.614927",
  "modified_by": "Administrator",
  "module": "eTims",
  "name": "eTims Job Queue",

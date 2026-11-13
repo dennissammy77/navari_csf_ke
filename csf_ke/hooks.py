@@ -80,6 +80,7 @@ doctype_js = {
 	"Customer": "csf_ke/overrides/customer.js",
 	"Supplier": "csf_ke/overrides/supplier.js",
 	"Item": "csf_ke/overrides/item.js",
+	"Purchase Invoice": "csf_ke/overrides/purchase_invoice.js",
 }
 
 # doctype_list_js = {"doctype" : "public/js/doctype_list.js"}

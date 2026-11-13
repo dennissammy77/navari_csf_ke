@@ -12,7 +12,15 @@
   "current_job",
   "next_job",
   "column_break_cfis",
-  "last_job"
+  "last_job",
+  "max_retries",
+  "retry_backoff_seconds",
+  "circuit_failure_threshold",
+  "circuit_cooldown_seconds",
+  "job_retention_hours",
+  "integration_request_success_retention_days",
+  "integration_request_failed_retention_days",
+  "integration_request_max_attempts"
  ],
  "fields": [
   {
@@ -57,13 +65,53 @@
    "fieldtype": "Link",
    "label": "Last Job",
    "options": "eTims Job Queue"
+  },
+  {
+   "fieldname": "max_retries",
+   "fieldtype": "Int",
+   "label": "max_retries"
+  },
+  {
+   "fieldname": "retry_backoff_seconds",
+   "fieldtype": "Int",
+   "label": "retry_backoff_seconds"
+  },
+  {
+   "fieldname": "circuit_failure_threshold",
+   "fieldtype": "Int",
+   "label": "circuit_failure_threshold"
+  },
+  {
+   "fieldname": "circuit_cooldown_seconds",
+   "fieldtype": "Int",
+   "label": "circuit_cooldown_seconds"
+  },
+  {
+   "fieldname": "job_retention_hours",
+   "fieldtype": "Int",
+   "label": "job_retention_hours"
+  },
+  {
+   "fieldname": "integration_request_success_retention_days",
+   "fieldtype": "Int",
+   "label": "integration_request_success_retention_days"
+  },
+  {
+   "fieldname": "integration_request_failed_retention_days",
+   "fieldtype": "Int",
+   "label": "integration_request_failed_retention_days"
+  },
+  {
+   "fieldname": "integration_request_max_attempts",
+   "fieldtype": "Int",
+   "label": "integration_request_max_attempts"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-06-11 17:41:04.255279",
+ "modified": "2026-11-13 12:03:55.514069",
  "modified_by": "Administrator",
  "module": "eTims",
  "name": "eTims Queue Manager",
