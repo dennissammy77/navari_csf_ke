@@ -72,7 +72,7 @@
    "fieldname": "customer_type",
    "fieldtype": "Select",
    "label": "Customer Type",
-   "options": "C2C, B2C",
+   "options": "C2C\nB2C",
    "reqd": 1
   },
   {
@@ -152,7 +152,7 @@
    "fieldname": "invoice_status",
    "fieldtype": "Select",
    "label": "Invoice Status",
-   "options": "Pending, Processing, Invoiced, Failed, Review Required",
+   "options": "Draft Created\nPending\nProcessing\nInvoiced\nFailed\nReview Required",
    "reqd": 1
   },
   {
@@ -187,7 +187,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2026-11-23 12:15:16.934938",
+ "modified": "2026-12-14 12:49:13.783022",
  "modified_by": "Administrator",
  "module": "eTims",
  "name": "CHUI Sales Transaction",
